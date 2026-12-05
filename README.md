@@ -1,4 +1,4 @@
-# Arduino Line Following Robot
+# Arduino Line Following Robot Car
 
 ## Hardware Components
 - Arduino Uno
